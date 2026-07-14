@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siber Tehdit Tespit Sistemi</title>
+    <style>
+        body {
+            background-color: #1a1a2e;
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .container {
+            width: 50%;
+            margin: 0 auto;
+            background-color: #16213e;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.5);
+            border: 1px solid #0f3460;
+        }
+
+        h1 {
+            color: #e94560;
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            color: #8b9bb4;
+            font-size: 14px;
+            margin-bottom: 30px;
+        }
+
+        .btn-tara {
+            background-color: #e94560;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-tara:hover {
+            background-color: #d13b56;
+            transform: scale(1.05);
+        }
+
+        .sonuc-kutusu {
+            margin-top: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            font-size: 22px;
+            font-weight: bold;
+
+            display: {
+                % if durum %
+            }
+
+            block {
+                % else %
+            }
+
+            none {
+                % endif %
+            }
+
+            ;
+        }
+
+        .red {
+            background-color: #ff4d4d;
+            color: white;
+            border: 2px solid #b30000;
+        }
+
+        .green {
+            background-color: #2ecc71;
+            color: white;
+            border: 2px solid #27ae60;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Merkezi Yapay Zeka Ağ Tespit Motoru</h1>
+        <p class="subtitle">NSL-KDD Modeli | Random Forest Algoritması Aktif</p>
+
+        <form action="/tara" method="POST">
+            <button type="submit" class="btn-tara">Rastgele Ağ Paketi Yakala ve Analiz Et</button>
+        </form>
+
+        <div class="sonuc-kutusu {{ renk }}">
+            {{ durum }}
+        </div>
+    </div>
+
+</body>
+
+</html>
